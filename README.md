@@ -2,7 +2,7 @@
 
 Predicts whether a machine is about to fail from its sensor readings, and shows the result in a web app.
 
-**Live demo:** (link coming soon)
+**Live demo:** https://predictive-maintenance-ml-8o6zsgigq8d8ud2oph7mvq.streamlit.app/
 
 ## Results on 2,000 unseen machines
 
